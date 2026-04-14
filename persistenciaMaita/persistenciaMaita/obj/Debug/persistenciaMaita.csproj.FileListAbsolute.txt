@@ -1,0 +1,5 @@
+C:\Users\User\Documents\taller\persistenciaMaita\persistenciaMaita\bin\Debug\persistenciaMaita.exe
+C:\Users\User\Documents\taller\persistenciaMaita\persistenciaMaita\bin\Debug\persistenciaMaita.pdb
+C:\Users\User\Documents\taller\persistenciaMaita\persistenciaMaita\obj\Debug\persistenciaMaita.csprojResolveAssemblyReference.cache
+C:\Users\User\Documents\taller\persistenciaMaita\persistenciaMaita\obj\Debug\persistenciaMaita.exe
+C:\Users\User\Documents\taller\persistenciaMaita\persistenciaMaita\obj\Debug\persistenciaMaita.pdb
